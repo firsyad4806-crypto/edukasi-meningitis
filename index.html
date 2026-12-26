@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173e62">
+  <title>Brain Adventure | Misi Selamatkan Otak</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">🎮 GAME EDUKASI KESEHATAN REMAJA</div>
+      <h1>🧠 BRAIN ADVENTURE</h1>
+      <p class="subtitle">Petualangan Mengenal Meningitis · Kenali Gejalanya, Lindungi Otakmu!</p>
+      <div class="stats">
+        <div class="stat"><span>🔵 PEMAIN 1</span><strong id="score1">0</strong><small>poin · posisi <b id="pos1">1</b>/20</small></div>
+        <div class="stat"><span>🟠 PEMAIN 2</span><strong id="score2">0</strong><small>poin · posisi <b id="pos2">1</b>/20</small></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="game-panel">
+      <div class="section-heading">
+        <div><span class="eyebrow dark">PAPAN PERMAINAN</span><h2>Jelajahi 20 kotak tantangan</h2></div>
+        <div class="turn-pill" id="turnPill">Giliran: 🔵 Pemain 1</div>
+      </div>
+      <div class="board-wrap">
+        <div class="board" id="board" aria-label="Papan permainan 20 kotak"></div>
+      </div>
+      <div class="controls">
+        <div class="dice-card">
+          <span class="muted">HASIL DADU</span>
+          <div id="dice" class="dice">🎲</div>
+          <span class="muted" id="diceMessage">Tekan tombol untuk mulai</span>
+        </div>
+        <button id="rollBtn" class="primary-btn">🎲 LEMPAR DADU</button>
+      </div>
+      <div id="notice" class="notice" role="status">Pemain 1 memulai permainan. Semoga berhasil!</div>
+    </section>
+
+    <aside class="side-panel">
+      <section class="card">
+        <span class="eyebrow dark">CARA BERMAIN</span>
+        <h2>Aturan permainan</h2>
+        <ol>
+          <li>Dimainkan oleh dua pemain secara bergantian.</li>
+          <li>Tekan <b>Lempar Dadu</b> untuk maju 1–6 kotak.</li>
+          <li>Jawab pertanyaan edukasi yang muncul.</li>
+          <li>Jawaban benar mendapat 10 poin.</li>
+          <li>Pemain pertama yang mencapai FINISH menjadi pemenang.</li>
+        </ol>
+      </section>
+      <section class="card learning">
+        <span class="eyebrow dark">MISI EDUKASI</span>
+        <h2>Apa yang akan dipelajari?</h2>
+        <div class="topic">🧠 Pengertian meningitis</div>
+        <div class="topic">🦠 Penyebab dan penularan</div>
+        <div class="topic">🌡️ Tanda dan gejala</div>
+        <div class="topic">🛡️ Pencegahan dan vaksinasi</div>
+        <div class="topic">🏥 Tindakan saat ada gejala bahaya</div>
+        <p class="mission-note">Setiap misi memiliki 5 pertanyaan. Total tersedia 25 pertanyaan edukasi.</p>
+      </section>
+      <button id="resetBtn" class="secondary-btn">↻ Mulai permainan baru</button>
+    </aside>
+  </main>
+
+  <footer>
+    <p><b>Brain Adventure</b> · Media edukasi meningitis untuk remaja</p>
+    <p class="footer-note">Game ini untuk edukasi, bukan alat diagnosis. Jika mengalami demam, sakit kepala hebat, leher kaku, atau sulit dibangunkan, segera cari pertolongan medis.</p>
+  </footer>
+
+  <div id="questionModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="questionTitle">
+    <div class="modal-card">
+      <div class="modal-top"><span class="eyebrow dark">KARTU TANTANGAN</span><span id="questionNumber" class="question-number">+10 POIN</span></div>
+      <p id="missionLabel" class="mission-label">Misi edukasi</p>
+      <h2 id="questionTitle">Pertanyaan</h2>
+      <p id="questionText" class="question-text"></p>
+      <div id="answers" class="answers"></div>
+      <div id="explanation" class="explanation hidden"></div>
+      <button id="continueBtn" class="primary-btn full hidden">Lanjutkan permainan →</button>
+    </div>
+  </div>
+
+  <div id="resultModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+    <div class="modal-card result-card">
+      <div class="trophy">🏆</div>
+      <h2 id="resultTitle">Misi selesai!</h2>
+      <p id="resultText"></p>
+      <div id="finalScores" class="final-scores"></div>
+      <button id="playAgainBtn" class="primary-btn full">↻ Main lagi</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
