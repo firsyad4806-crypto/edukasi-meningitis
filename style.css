@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{--navy:#173e62;--blue:#2877b9;--orange:#e68a35;--ink:#203247;--muted:#64748b;--paper:#f4f7fb;--line:#e1e8f0;--green:#21865a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Nunito',Arial,sans-serif}
+.hero{background:linear-gradient(135deg,#123451,#245b83);color:#fff;padding:34px 20px 42px}
+.hero-inner{max-width:1120px;margin:auto;text-align:center}
+.eyebrow{font-size:.72rem;font-weight:900;letter-spacing:1.4px;color:#c7e4fb}
+.eyebrow.dark{color:#47708f}
+h1{font-size:clamp(2rem,5vw,3.2rem);margin:10px 0 4px;font-weight:900;letter-spacing:.5px}
+.subtitle{margin:0;color:#d8eafa}
+.stats{display:flex;justify-content:center;gap:14px;margin:26px auto 0;max-width:470px}
+.stat{background:#ffffff17;border:1px solid #ffffff30;border-radius:15px;padding:12px 20px;flex:1;min-width:0}
+.stat span,.stat small{display:block;font-size:.75rem;color:#e2eff9}
+.stat strong{display:block;font-size:1.8rem;line-height:1.3}
+.container{max-width:1120px;margin:26px auto;padding:0 18px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,.8fr);gap:22px}
+.game-panel,.card{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 25px #163a5910}
+.game-panel{padding:22px}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+h2{margin:4px 0 0;font-size:1.25rem}
+.turn-pill{background:#eaf3fb;color:#245b83;padding:9px 13px;border-radius:99px;font-size:.8rem;font-weight:900}
+.board-wrap{background:#f0f5fa;border-radius:16px;padding:12px}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tile{min-height:86px;border:1px solid #dce6ef;background:#fff;border-radius:12px;padding:8px 5px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;position:relative}
+.tile .tile-no{font-size:.66rem;color:#718096;font-weight:900}
+.tile .tile-icon{font-size:1.35rem}
+.tile .tile-name{font-size:.68rem;font-weight:900;color:#456079}
+.tile.start{background:#e1f0ff;border-color:#9bc9ed}
+.tile.finish{background:#dff5e8;border-color:#91d6ad}
+.tile.current{outline:3px solid #e7b34d;outline-offset:1px}
+.pawns{display:flex;gap:4px;min-height:16px}
+.pawn{font-size:1rem;line-height:1}
+.controls{display:flex;align-items:center;gap:14px;margin-top:17px}
+.dice-card{background:#f4f7fb;border-radius:14px;padding:10px 15px;min-width:120px;text-align:center}
+.muted{display:block;font-size:.68rem;color:var(--muted);font-weight:800}
+.dice{font-size:2rem;font-weight:900;line-height:1.35}
+.primary-btn,.secondary-btn{border:0;border-radius:12px;padding:14px 18px;font:900 .9rem 'Nunito',sans-serif;cursor:pointer;transition:.15s}
+.primary-btn{background:var(--navy);color:white;flex:1}
+.primary-btn:hover{background:#245b83;transform:translateY(-1px)}
+.primary-btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.secondary-btn{background:#eaf0f6;color:#31536f;width:100%}
+.notice{margin-top:14px;padding:11px 13px;border-radius:11px;background:#eef6fc;color:#31536f;font-size:.85rem;font-weight:700}
+.side-panel{display:flex;flex-direction:column;gap:14px}
+.card{padding:20px}
+.card ol{padding-left:20px;margin-bottom:0;color:#526477;font-size:.88rem;line-height:1.7}
+.topic{padding:9px 10px;border-radius:10px;background:#f3f7fb;margin-top:8px;font-size:.85rem;font-weight:800}
+footer{text-align:center;padding:18px 20px 28px;color:#53677a;font-size:.85rem}
+.footer-note{max-width:800px;margin:5px auto;color:#718096;font-size:.76rem}
+.modal{position:fixed;inset:0;background:#0d2035a8;display:flex;align-items:center;justify-content:center;padding:18px;z-index:5}
+.hidden{display:none!important}
+.modal-card{background:#fff;border-radius:20px;padding:25px;width:min(100%,520px);max-height:90vh;overflow:auto;box-shadow:0 20px 70px #06192d55}
+.modal-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.question-number{background:#fff3d8;color:#8c5b0b;border-radius:30px;padding:7px 11px;font-size:.75rem;font-weight:900}
+.question-text{color:#526477;line-height:1.55}
+.answers{display:grid;gap:9px;margin:18px 0}
+.answer-btn{border:1px solid var(--line);border-radius:11px;background:#fff;padding:12px;text-align:left;font:700 .9rem 'Nunito',sans-serif;color:var(--ink);cursor:pointer}
+.answer-btn:hover:not(:disabled){border-color:#6aa5d2;background:#f2f8fd}
+.answer-btn.correct{border-color:#65bd8b;background:#eaf8ef}
+.answer-btn.wrong{border-color:#e69a91;background:#fff0ee}
+.explanation{padding:13px;border-radius:11px;background:#eff6fb;color:#34536d;font-size:.88rem;line-height:1.55;margin:12px 0}
+.full{width:100%}
+.trophy{font-size:3rem;text-align:center}
+.result-card{text-align:center}
+.final-scores{display:flex;gap:10px;margin:20px 0}
+.final-scores div{background:#f1f5f9;border-radius:12px;padding:12px;flex:1;font-weight:900}
+@media(max-width:800px){.container{grid-template-columns:1fr}.section-heading{align-items:flex-start;flex-direction:column}.turn-pill{align-self:flex-start}}
+@media(max-width:420px){.game-panel{padding:13px}.board-wrap{padding:7px}.board{gap:5px}.tile{min-height:72px;padding:6px 2px}.tile .tile-name{font-size:.59rem}.tile .tile-icon{font-size:1.1rem}.controls{align-items:stretch;flex-direction:column}.dice-card{display:flex;align-items:center;justify-content:space-between}.stats{gap:8px}.stat{padding:10px 8px}}
+
+.mission-label{display:inline-block;margin:14px 0 0;padding:7px 11px;border-radius:9px;background:#eaf3fb;color:#245b83;font-size:.78rem;font-weight:900}.mission-note{font-size:.78rem;color:#718096;line-height:1.5;margin:12px 2px 0}
